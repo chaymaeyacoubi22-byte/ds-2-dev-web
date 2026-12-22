@@ -19,17 +19,17 @@
         @endforeach
 
         <label for="title">Titre</label>
-        <input id="title" name="title" value="{{ old('title') }}" required>
+        <input id="title" name="title" value="{{ old('title') }}">
 
         <label for="description">Description</label>
-        <textarea id="description" name="description" required>{{ old('description') }}</textarea>
+        <textarea id="description" name="description">{{ old('description') }}</textarea>
 
         <label for="priority">Priorité</label>
-        <select id="priority" name="priority" required>
+        <select id="priority" name="priority">
             <option value="">Choisir une priorité</option>
-            <option value="low" @selected(old('priority')==='low')>Low</option>
-            <option value="normal" @selected(old('priority')==='normal')>Normal</option>
-            <option value="high" @selected(old('priority')==='high')>High</option>
+            <option value="low" @selected(old('priority') === 'low')>Low</option>
+            <option value="normal" @selected(old('priority') === 'normal')>Normal</option>
+            <option value="high" @selected(old('priority') === 'high')>High</option>
         </select>
 
         <br><br>
